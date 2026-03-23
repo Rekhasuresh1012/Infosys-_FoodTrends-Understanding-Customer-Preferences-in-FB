@@ -57,4 +57,8 @@ Developed an interactive Food Trend Dashboard to analyze and visualize changing 
 [Milestone 2.pdf](https://github.com/user-attachments/files/26184734/Milestone.2.pdf)
 [Milestone 1.pdf](https://github.com/user-attachments/files/26184724/Milestone.1.pdf)
 
+👩‍💻 Author
+Rekha S
+BCA | Aspiring Data Analyst
+
 
